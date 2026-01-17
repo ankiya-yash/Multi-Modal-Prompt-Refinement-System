@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-Modal Prompt Refinement System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Multi‑Modal Prompt Refinement</h1>
+  </header>
+
+  <section class="container">
+    <div class="card">
+      <h2>Input Panel</h2>
+      <textarea id="textInput" placeholder="Describe your product idea..."></textarea>
+
+      <div class="upload-box" id="dropzone">
+        <p>Drag & Drop files here or click to upload</p>
+        <input type="file" id="fileInput" multiple>
+      </div>
+
+      <button class="btn" onclick="processInputs()">Refine Prompt</button>
+    </div>
+
+    <div class="card output">
+      <h2>Refined Output</h2>
+      <pre id="result"></pre>
+      <button class="btn export" onclick="exportJSON()">Export JSON</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
